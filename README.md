@@ -2,6 +2,9 @@
 
 Uma aplicação web interativa que simula uma bateria eletrônica, permitindo aos usuários tocar diferentes sons de percussão usando o teclado ou clicando nas esferas visuais na tela. Desenvolvido com HTML, CSS e JavaScript puro.
 
+## Teste por aqui
+[Testar](https://abrahaobraga10.github.io/Drum-Kit/)
+
 
 ## ✨ Funcionalidades
 
